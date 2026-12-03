@@ -442,7 +442,7 @@ def get_current_user():
 # AUTHENTICATION VIEW (LOGIN & REGISTER)
 # ==========================================
 def render_auth_page():
-    st.title("🔒 Team NDA & Idea Vault")
+    st.title("🔒 TechKareAI Team NDA & Idea Vault")
     st.caption("Sign the Mutual Non-Disclosure & Non-Use Agreement before viewing or pitching startup ideas.")
 
     tab_login, tab_register = st.tabs(["Sign In", "Create Account (Invited Members)"])
@@ -830,7 +830,7 @@ def render_dashboard(user):
                     st.rerun()
 
         with col_status:
-            st.subheader("Team NDA Compliance Status")
+            st.subheader("TechKareAI Team NDA Compliance Status")
             conn = get_conn()
             try:
                 with conn.cursor() as c:
