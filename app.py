@@ -804,8 +804,8 @@ def render_dashboard(user):
                 eff_date = st.text_input("Effective Date", value=curr_settings["effective_date"])
                 term_yrs = st.selectbox(
                     "Confidentiality Duration (Section 7)",
-                    options=["3", "5"],
-                    index=0 if curr_settings["term_years"] == "3" else 1
+                    options=["25", "30"],
+                    index=0 if curr_settings["term_years"] == "25" else 1
                 )
                 gov_law = st.text_input(
                     "Governing Law (Section 9)",
