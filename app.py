@@ -106,7 +106,7 @@ def init_db():
                     """INSERT INTO nda_settings (id, effective_date, term_years, governing_law)
                        VALUES (1, %s, %s, %s)
                        ON CONFLICT (id) DO NOTHING""",
-                    (default_effective_date, "3", "Tamil Nadu, India")
+                    (default_effective_date, "3", "India")
                 )
 
                 # Seed Admin
