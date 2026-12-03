@@ -14,7 +14,7 @@ import re
 # PAGE CONFIG
 # ==========================================
 st.set_page_config(
-    page_title="Team NDA & Idea Vault",
+    page_title="TechKareAI Team NDA & Idea Vault",
     page_icon="🔒",
     layout="wide"
 )
@@ -286,10 +286,10 @@ def send_invite_email(invitee_email: str, invited_by: str):
     smtp_server, smtp_port, sender_email, sender_password = creds
     app_url = get_app_url()
 
-    subject = "Invitation: Join the Team NDA & Idea Vault"
+    subject = "Invitation: Join the TechKareAI Team NDA & Idea Vault"
     body = f"""Hello,
 
-You have been invited by {invited_by} to join the Team NDA & Idea Vault.
+You have been invited by {invited_by} to join the TechKareAI Team NDA & Idea Vault.
 
 Next Steps:
 1. Open the portal: {app_url}
@@ -298,7 +298,7 @@ Next Steps:
 4. Review and digitally sign the Mutual Non-Disclosure and Non-Use Agreement to unlock the Team Idea Vault.
 
 Regards,
-Team NDA & Idea Vault System
+TechKareAI Team NDA & Idea Vault System
 """
     try:
         server = smtplib.SMTP(smtp_server, smtp_port)
@@ -401,7 +401,7 @@ Please sign in and complete your signature here:
 {app_url}
 
 Regards,
-Team NDA & Idea Vault System
+TechKareAI Team NDA & Idea Vault System
 """
     try:
         server = smtplib.SMTP(smtp_server, smtp_port)
