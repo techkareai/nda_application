@@ -106,7 +106,7 @@ def init_db():
                     """INSERT INTO nda_settings (id, effective_date, term_years, governing_law)
                        VALUES (1, %s, %s, %s)
                        ON CONFLICT (id) DO NOTHING""",
-                    (default_effective_date, "3", "India")
+                    (default_effective_date, "25", "India")
                 )
 
                 # Seed Admin
@@ -477,7 +477,7 @@ def render_auth_page():
             reg_name = st.text_input("Full Legal Name (appears in Section 1 & Signature)")
             reg_city = st.text_input(
                 "City / Residential Address (appears in Section 1 of the NDA)",
-                placeholder="e.g., Coimbatore, Tamil Nadu, India"
+                placeholder="e.g., India"
             )
             reg_email = st.text_input("Invited Email Address").strip().lower()
             reg_pass = st.text_input("Create Password", type="password")
